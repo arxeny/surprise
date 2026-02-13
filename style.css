@@ -1,0 +1,106 @@
+body {
+  margin: 0;
+  overflow: hidden;
+  background: linear-gradient(to right, #ff9a9e, #fad0c4);
+  font-family: 'Poppins', sans-serif;
+  text-align: center;
+  height: 100vh;
+}
+
+.container {
+  margin-top: 15%;
+  transition: all 1s ease;
+}
+
+h1 {
+  font-family: 'Dancing Script', cursive;
+  font-size: 50px;
+  color: white;
+}
+
+button {
+  padding: 15px 30px;
+  margin: 20px;
+  font-size: 20px;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#yesBtn {
+  background: #ff4081;
+  color: white;
+}
+
+#noBtn {
+  background: gray;
+  color: white;
+  position: absolute;
+}
+
+#msg {
+  margin-top: 20px;
+  color: white;
+  font-size: 30px;
+}
+
+#loveLetter {
+  display: none;
+  width: 60%;
+  margin: auto;
+  background: rgba(255,255,255,0.2);
+  backdrop-filter: blur(10px);
+  padding: 20px;
+  border-radius: 20px;
+  color: white;
+  font-size: 18px;
+  box-shadow: 0px 0px 20px pink;
+  animation: zoomIn 2s ease forwards;
+}
+
+@keyframes zoomIn {
+  from {
+    transform: scale(0.5);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* floating hearts */
+.heart {
+  position: absolute;
+  font-size: 20px;
+  animation: floatUp 5s linear infinite;
+  opacity: 0.7;
+}
+
+@keyframes floatUp {
+  0% {
+    transform: translateY(100vh) scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-10vh) scale(2);
+    opacity: 0;
+  }
+}
+
+
+#question {
+  font-family: 'Great Vibes', cursive;
+  font-size: 60px;
+  color: white;
+  text-shadow: 0px 0px 10px pink,
+               0px 0px 20px hotpink,
+               0px 0px 30px red;
+  animation: glow 2s infinite alternate;
+}
+
+.moveUp {
+  transform: translateY(-70px);
+  transition: 1s ease;
+}
